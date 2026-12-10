@@ -1,22 +1,44 @@
-# Hello 👋
-## Unreal Engine Developer | Game Development Enthusiast
+# Hi, I'm Arham 👋
 
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Blueprint](https://img.shields.io/badge/Blueprint-%23137CBD.svg?style=for-the-badge&logo=blueprint&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**Software engineer.** I build mobile apps, web apps and developer tools. My background is in games: I studied Computer Games Development at the University of Westminster and still build in Unreal Engine and for VR.
 
-<img align="right" alt="Xbox Gaming GIF" width="400" src="https://media.giphy.com/media/zWs1QFtBkzMLE7B04A/giphy.gif">
+- 📱 Co-founder of **The Founders Ltd**: I co-built [**Scrolls**](https://thescrollsapp.com) (App Store and Google Play) and [**KeepJar**](https://mykeepjar.com) (App Store and web).
+- 🥽 Creative Technologist at the **University of Westminster Fabrication Lab**, building tools, VR apps and Unreal Engine installations for teaching and research.
+- 🎓 BSc (Hons) Computer Games Development, University of Westminster (2024).
 
-I'm a passionate game developer specializing in Unreal Engine and C++. My focus is on creating performant gameplay systems, VR development, and implementing advanced game mechanics.
+## What I've built
 
-### 🎮 My Projects
+### Products (private repos)
 
-- **Drone Simulator** - A VR Drone simulator made for my final year project was to practise
-  physics based programming and real world calculations. Also to research into VR controls
-  and motion smoothing.
+| | What it is | Built with |
+|---|---|---|
+| [**Scrolls**](https://thescrollsapp.com) | A reading app that splits books into short passages you swipe through. Flutter app, React publisher portal and Astro site, all on one Supabase backend. 164 test files, CI for the app and database migrations. | Flutter · Dart · Supabase · Postgres · RevenueCat · React |
+| [**KeepJar**](https://mykeepjar.com) | Save links, posts and screenshots from any app, then find them again by meaning or exact words. iPhone app, web app, browser extension and an MCP server for AI assistants. | Flutter · React · Supabase · Paddle · MCP |
 
-- **IdlFarming** - A farming simulator that was made in c++ for the CLI to practise game logic and get better
-  at practising game logic. 
+### Open source
 
-Currently using GitLab for my workflow for Meta Quest Development and general Unreal Engine projects.
+| | What it is | Built with |
+|---|---|---|
+| [**agent-delegate**](https://github.com/goingafk/agent-delegate) | One command that hands coding tasks to AI agents (Codex, Claude Code, Copilot) in isolated git worktrees, with hard usage caps, model checks and a call log. | Python (standard library only) |
+| [**deck-cartridges**](https://github.com/goingafk/deck-cartridges) | Plug an SSD into a Steam Deck and the game on it launches, like a cartridge. | Python · React · Decky Loader |
+| [**eventBounty**](https://github.com/goingafk/eventBounty) | Bounties for event attendees with a live wall and AI-ranked photo entries. Built at a hackathon. | Next.js · TypeScript · Supabase Realtime |
+| [**FrameMouse**](https://github.com/goingafk/FrameMouse) | Turns the Steam Frame VR controller into a desk mouse. | C++ · OpenVR · Linux uinput |
+
+### Games
+
+| | What it is | Built with |
+|---|---|---|
+| [**Danube Fields**](https://github.com/goingafk/iLRN-Game-Jam-Project) | A sustainable farming game made with an international team at the iLRN game jam in Vienna. | Unreal Engine 5 |
+| **Flyaway** | My final-year project: a VR drone simulator for Meta Quest, with flight modelled from lift, drag and gravity. | Unreal Engine 5 · C++ · OpenXR |
+| [**Game jams**](https://goingafk.itch.io) | Global Game Jam, iLRN and One Button Game Jam entries. | Unreal Engine |
+
+## Tools I use
+
+**Languages:** Python · Dart · TypeScript / JavaScript · SQL · C++<br>
+**Apps and web:** Flutter · React · Next.js · Astro<br>
+**Backend:** Supabase · PostgreSQL · Edge Functions · Cloudflare Workers · Node.js<br>
+**Games and XR:** Unreal Engine 5 · OpenXR · Meta Quest
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/arhamshikdar) · [itch.io](https://goingafk.itch.io)
